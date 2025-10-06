@@ -56,7 +56,7 @@ const Navbar = () => {
       {isMenuOpen && (
         <div className="fixed top-19 left-0 w-full z-50 bg-white flex flex-col gap-5 shadow-xs shadow-gray-400 border-t border-gray-100 py-8 px-2 animate-fade-in-up">
           <NavItems />
-          <p>Sign In</p>
+          <p className="text-center hover:bg-green-800 w-full py-2 hover:text-white">Sign In</p>
         </div>
       )}
     </header>

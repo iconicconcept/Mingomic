@@ -14,7 +14,7 @@ const NavItems = () => {
   const pathname = usePathname();
 
   return (
-    <nav className="flex items-center flex-col md:flex-row gap-4">
+    <nav className="flex items-center flex-col md:flex-row gap-2">
       {navItems.map(({ label, href }) => (
         <Link
           href={href}
@@ -23,7 +23,7 @@ const NavItems = () => {
             pathname === href && "text-green-700 font-semibold underline"
           )}
         >
-          {label}
+            <h2 className="hover:border w-full md:w-max hover:border-green-600 px-3 py-1 rounded-[10px]">{label}</h2>
         </Link>
       ))}
     </nav>
